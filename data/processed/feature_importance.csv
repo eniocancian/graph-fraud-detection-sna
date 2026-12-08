@@ -1,0 +1,16 @@
+feature,importance_gain
+graph_component_fraud_rate,163963.94015972316
+graph_avg_entity_degree,8146.74352812022
+amount,5041.581159815192
+merchant_code,3150.714224115014
+hour,2891.049027867615
+category_code,1132.189067095518
+graph_pagerank,848.215370953083
+dayofweek,739.0742360129952
+graph_degree,617.5356690958142
+graph_betweenness,98.1015092432499
+is_weekend,12.930330038070679
+log_amount,0.0
+graph_max_entity_degree,0.0
+graph_community_size,0.0
+graph_component_size,0.0

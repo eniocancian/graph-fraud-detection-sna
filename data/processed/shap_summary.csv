@@ -1,0 +1,16 @@
+feature,mean_abs_shap
+graph_component_fraud_rate,2.1240368030500565
+graph_avg_entity_degree,0.2931143810118693
+amount,0.11774750613292889
+merchant_code,0.0679768938951904
+hour,0.052839778888881105
+dayofweek,0.040023860170117206
+category_code,0.03389410964487529
+graph_pagerank,0.032382107905168864
+graph_degree,0.021215076252983533
+graph_betweenness,0.003749716147723112
+is_weekend,0.0006699708414781554
+log_amount,0.0
+graph_max_entity_degree,0.0
+graph_community_size,0.0
+graph_component_size,0.0

@@ -1,0 +1,4 @@
+model,pr_auc,roc_auc,f1_score,recall_at_5pct,optimal_threshold,fraud_prevented_brl,review_cost_brl,net_savings_brl,fraud_volume_captured_pct
+LightGBM_Tabular_Baseline,0.3591,0.9116,0.4375,0.3075,0.28,69860.33,16170.0,53690.33,89.52
+LightGBM_Tabular_plus_Unsupervised_SNA,0.8273,0.9743,0.8755,0.6842,0.15,69136.16,7365.0,61771.16,88.59
+LightGBM_Tabular_plus_Full_SNA,0.8158,0.9654,0.8466,0.6814,0.64,67107.88,6240.0,60867.88,86.0
